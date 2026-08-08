@@ -17,6 +17,7 @@ storage.t {
  sound 2;
  font 3;
  data 4;
+ video 5;
 };
 
 storage.photo.mode {
