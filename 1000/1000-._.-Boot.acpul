@@ -25,6 +25,8 @@ BOOT.A3D 0;
 BOOT.APPS 1;
 BOOT.APPS.RAY3D 0;
 
+BOOT.GTA 1;
+
 BOOT.ADA 0;
 
 BOOT.RESUME 0;
@@ -506,7 +508,7 @@ rrr+=1;
 #if (r0) {
 # node.new.this.ex(r0, NNN(gta7), 0);
 #};
-if (rrr==3) {
+if ((rrr==3)*BOOT.GTA) {
  node.new.this.ex(u0, NNN(gta7), 0);
 };
 
